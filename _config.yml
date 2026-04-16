@@ -1,0 +1,5 @@
+title: Why We Can't Run Frontier Open-Weight LLMs on Personal Computers
+description: Memory capacity gets the headlines, but memory bandwidth is the real reason frontier open-weight models won't run on personal hardware.
+theme: jekyll-theme-cayman
+
+show_downloads: false
