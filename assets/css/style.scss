@@ -3,6 +3,28 @@
 
 @import "{{ site.theme }}";
 
+body {
+  font-family: 'Google Sans Flex', sans-serif;
+}
+
+.main-content {
+  font-family: 'Google Sans Flex', sans-serif;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  font-family: 'Google Sans Flex', sans-serif;
+}
+
+.page-header .project-name,
+.page-header .project-tagline {
+  font-family: 'Google Sans Flex', sans-serif;
+}
+
 .site-footer {
   display: none;
 }
